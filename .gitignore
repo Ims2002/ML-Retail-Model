@@ -1,0 +1,68 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---------- Entornos virtuales ----------
+.venv/
+venv/
+env/
+ENV/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.jupyter/
+
+# ---------- Datos derivados / pesados ----------
+# Mantenemos data/raw/online_retail_II.xlsx (es la fuente).
+# Excluimos cacheos y procesados que se pueden regenerar.
+data/processed/*
+!data/processed/.gitkeep
+*.pkl
+*.parquet
+*.feather
+*.h5
+
+# ---------- Modelos entrenados ----------
+models/*
+!models/.gitkeep
+
+# ---------- Artefactos de boosting ----------
+catboost_info/
+lightgbm_info/
+xgboost_info/
+
+# ---------- Figuras temporales (mantener solo las finales) ----------
+reports/figures/tmp/
+
+# ---------- VSCode (parcial) ----------
+.vscode/launch.json
+.vscode/tasks.json
+# Mantenemos .vscode/settings.json para compartir config del proyecto
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- IDE ----------
+.idea/
+*.swp
+*.swo
+
+# ---------- Logs / temporales ----------
+*.log
+*.tmp
+.cache/
+
+# ---------- Secretos ----------
+.env
+.env.local
+*.key

@@ -1,0 +1,31 @@
+# Core
+numpy>=1.26
+pandas>=2.2
+openpyxl>=3.1          # leer online_retail_II.xlsx
+
+# Visualizacion
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+
+# Modelado
+scikit-learn>=1.5
+xgboost>=2.0
+lightgbm>=4.3
+catboost>=1.2
+imbalanced-learn>=0.12 # SMOTE y similares
+
+# Explicabilidad
+shap>=0.45
+
+# Optimizacion de hiperparametros
+optuna>=3.6
+
+# Notebook / dev
+jupyter>=1.0
+ipykernel>=6.29
+notebook>=7.0
+
+# Utilidades
+joblib>=1.4
+tqdm>=4.66
